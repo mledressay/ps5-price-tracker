@@ -1,11 +1,36 @@
 {
-  "updated": "2026-01-18T09:00:00-06:00",
-  "prices": [
-    {
-      "store": "Walmart Canada",
-      "model": "PS5 Digital",
-      "price": 579.96,
-      "inStock": true
-    }
-  ]
+  "updated": "2026-01-18T16:00:00Z",
+  "products": {
+    "PS5 Digital": [
+      {
+        "store": "Walmart",
+        "price": 579.96,
+        "inStock": true
+      },
+      {
+        "store": "Best Buy",
+        "price": 589.99,
+        "inStock": true
+      }
+    ],
+    "PS5 Disc": [
+      {
+        "store": "Walmart",
+        "price": 649.96,
+        "inStock": true
+      },
+      {
+        "store": "Amazon",
+        "price": 654.99,
+        "inStock": false
+      }
+    ],
+    "PS5 Pro": [
+      {
+        "store": "Visions",
+        "price": 959.99,
+        "inStock": true
+      }
+    ]
+  }
 }
